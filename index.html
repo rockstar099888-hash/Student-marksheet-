@@ -1,0 +1,167 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>JIT result portal</title>
+<meta name="claude:search" content="Result portal for Jain Institute of Technology, Davangere. Faculty sign in to add student marks. Students sign in with USN, name and a captcha to see only their own marks and grade. Animated navy and gold design with a campus photo and a graduate illustration.">
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<div id="preview-note" hidden></div>
+
+<!-- ============ PAGE 1: SIGN IN (faculty / student) ============ -->
+<section id="v-login" class="view enter">
+  <div class="login-shell">
+    <aside class="brand">
+      <span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span>
+      <span class="conf" style="--x:12%;--d:0s"></span><span class="conf" style="--x:26%;--d:1.2s"></span>
+      <span class="conf" style="--x:41%;--d:2.4s"></span><span class="conf" style="--x:58%;--d:.6s"></span>
+      <span class="conf" style="--x:72%;--d:1.8s"></span><span class="conf" style="--x:88%;--d:3s"></span>
+
+      <div class="brand-top">
+        <img class="logo" src="img/logo.png" alt="JGI logo" width="84" height="82">
+        <div>
+          <p class="trust">ARKA Educational &amp; Cultural Trust (Regd.)</p>
+          <h1 class="college">Jain Institute of Technology</h1>
+          <p class="place">Davangere</p>
+        </div>
+      </div>
+      <p class="aff">A unit of Jain Group of Institutions, Bengaluru<br>Affiliated to VTU Belagavi · Approved by AICTE, New Delhi · NAAC A+ accredited</p>
+
+      <div class="grad-wrap">
+        <svg class="grad" viewBox="0 0 260 320" role="img" aria-label="Illustration of a graduate student holding a diploma">
+          <ellipse cx="130" cy="309" rx="72" ry="8" fill="#000" opacity=".25"/>
+          <!-- neck -->
+          <rect x="119" y="124" width="22" height="34" rx="8" fill="#e0ad7e"/>
+          <!-- gown -->
+          <path d="M60 308 C58 232 68 178 100 150 L160 150 C192 178 202 232 200 308 Z" fill="#2459e0"/>
+          <path d="M92 190 C88 240 86 280 84 308 M168 190 C172 240 174 280 176 308" stroke="#1a43b0" stroke-width="3" fill="none" opacity=".6"/>
+          <!-- shirt + stole -->
+          <polygon points="111,150 149,150 130,198" fill="#fff"/>
+          <path d="M98 154 L114 150 L128 200 L118 308 L100 308 Z" fill="#f2b705"/>
+          <path d="M162 154 L146 150 L132 200 L142 308 L160 308 Z" fill="#f2b705"/>
+          <path d="M104 262 L120 262 M140 262 L156 262 M104 272 L119 272 M141 272 L156 272" stroke="#b98300" stroke-width="3"/>
+          <!-- left arm (hanging) -->
+          <path d="M72 168 C52 204 50 248 58 278 L84 278 C82 242 86 202 102 168 Z" fill="#2459e0"/>
+          <circle cx="71" cy="284" r="11" fill="#e8b88a"/>
+          <!-- right arm holding diploma -->
+          <path d="M188 168 C214 192 216 228 198 250 L176 236 C188 218 186 200 170 184 Z" fill="#2459e0"/>
+          <g transform="rotate(-38 196 252)">
+            <rect x="158" y="244" width="76" height="17" rx="8.5" fill="#fff4d6"/>
+            <rect x="190" y="243" width="9" height="19" fill="#c1121f"/>
+          </g>
+          <circle cx="190" cy="252" r="11" fill="#e8b88a"/>
+          <!-- head -->
+          <circle cx="101" cy="102" r="6.5" fill="#e0ad7e"/><circle cx="159" cy="102" r="6.5" fill="#e0ad7e"/>
+          <ellipse cx="130" cy="100" rx="29" ry="34" fill="#e8b88a"/>
+          <path d="M101 92 C104 70 156 70 159 92 C150 82 110 82 101 92 Z" fill="#1b1b30"/>
+          <circle cx="118" cy="102" r="3.4" fill="#1b1b30"/><circle cx="142" cy="102" r="3.4" fill="#1b1b30"/>
+          <path d="M111 93 Q118 89 125 93 M135 93 Q142 89 149 93" stroke="#1b1b30" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+          <path d="M117 118 Q130 131 143 118" stroke="#7a3b2e" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+          <circle cx="110" cy="115" r="5" fill="#f08a8a" opacity=".35"/><circle cx="150" cy="115" r="5" fill="#f08a8a" opacity=".35"/>
+          <!-- mortarboard -->
+          <path d="M99 76 L99 90 Q130 103 161 90 L161 76 Z" fill="#0e1838"/>
+          <polygon points="56,68 130,41 204,68 130,95" fill="#16255a" stroke="#0a1330" stroke-width="2" stroke-linejoin="round"/>
+          <circle cx="130" cy="68" r="4.5" fill="#f2b705"/>
+          <path d="M130 68 L188 74" stroke="#f2b705" stroke-width="2.4" fill="none"/>
+          <g class="tassel"><line x1="188" y1="74" x2="188" y2="106" stroke="#f2b705" stroke-width="2.4"/><rect x="182" y="102" width="12" height="22" rx="4" fill="#f2b705"/></g>
+          <!-- tossed cap + sparkles -->
+          <g class="toss"><polygon points="20,58 46,48 72,58 46,68" fill="#16255a" stroke="#f2b705" stroke-width="1.5" stroke-linejoin="round"/><path d="M34 62 L34 70 Q46 76 58 70 L58 62" fill="#0e1838"/></g>
+          <path class="spark s1" d="M222 40 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill="#f2b705"/>
+          <path class="spark s2" d="M30 150 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5z" fill="#fff"/>
+          <path class="spark s3" d="M236 140 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" fill="#fff"/>
+        </svg>
+      </div>
+      <p class="tagline">Student Result Portal</p>
+    </aside>
+
+    <div class="panel">
+      <div class="card login-card">
+        <h2>Sign in</h2>
+        <p class="lead">Faculty add and manage results. Students view their own marks and grade.</p>
+
+        <div class="tabs" role="tablist" aria-label="Sign in as">
+          <span class="tab-ind" id="tab-ind"></span>
+          <button type="button" role="tab" id="tab-faculty" aria-selected="true" aria-controls="faculty-form">Faculty</button>
+          <button type="button" role="tab" id="tab-student" aria-selected="false" aria-controls="student-form">Student</button>
+        </div>
+
+        <form id="faculty-form" autocomplete="off">
+          <label for="f-id">Faculty ID<input id="f-id" required autocapitalize="off" autocorrect="off" spellcheck="false"></label>
+          <label for="f-pw">Password<input id="f-pw" type="password" required></label>
+          <button type="submit" class="btn" id="f-go">Sign in as faculty</button>
+          <p class="hint" id="f-hint">Demo account: faculty / jit@123</p>
+        </form>
+
+        <form id="student-form" autocomplete="off" hidden>
+          <label for="s-usn">USN<input id="s-usn" autocapitalize="characters" autocorrect="off" spellcheck="false" placeholder="e.g. 1JT24CS001" required></label>
+          <label for="s-name">Student name<input id="s-name" placeholder="As registered with the college" required></label>
+          <div class="captcha-row">
+            <div id="captcha-img" class="captcha-img" aria-label="Captcha image"></div>
+            <button type="button" class="btn ghost small" id="captcha-new" aria-label="Get a new captcha">New</button>
+          </div>
+          <label for="captcha">Type the letters shown<input id="captcha" maxlength="5" required></label>
+          <button type="submit" class="btn" id="s-go">View my result</button>
+        </form>
+
+        <p id="login-msg" role="alert"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PAGE 2: FACULTY PORTAL ============ -->
+<section id="v-faculty" class="view" hidden>
+  <header class="topbar">
+    <img src="img/logo.png" alt="" width="40" height="39"><strong>Jain Institute of Technology, Davangere</strong>
+    <span class="pill">Faculty</span>
+    <button type="button" class="btn ghost small" id="f-out">Sign out</button>
+  </header>
+  <div class="hero"><div class="hero-in"><h2>Result management</h2><p>Add student marks and review the class. Students see only their own result.</p></div></div>
+
+  <main class="wrap">
+    <section class="stats" id="stats" aria-live="polite"></section>
+
+    <section class="card">
+      <h3>Add a student</h3>
+      <form id="add-form" class="add-grid" novalidate>
+        <label for="a-name">Name<input id="a-name" autocomplete="off"></label>
+        <label for="a-usn">USN<input id="a-usn" autocomplete="off"></label>
+        <label for="a-m0">Maths<input id="a-m0" inputmode="numeric" autocomplete="off"></label>
+        <label for="a-m1">Physics<input id="a-m1" inputmode="numeric" autocomplete="off"></label>
+        <label for="a-m2">Java<input id="a-m2" inputmode="numeric" autocomplete="off"></label>
+        <button type="submit" class="btn">Add student</button>
+      </form>
+      <p id="add-msg" role="status"></p>
+    </section>
+
+    <section class="card">
+      <h3>Results</h3>
+      <div class="bar">
+        <input id="q" placeholder="Search by USN or name" aria-label="Search by USN or name">
+        <button type="button" class="btn ghost" id="topper-btn">Show topper</button>
+      </div>
+      <div class="scroll"><table>
+        <thead><tr><th>Name</th><th>USN</th><th class="n">Maths</th><th class="n">Physics</th><th class="n">Java</th><th class="n">Total</th><th class="n">%</th><th>Grade</th><th></th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table></div>
+      <p class="note">Grades: S 90+, A 80+, B 70+, C 60+, D 50+, E 40+, F below 40. Marks are out of 100 per subject.</p>
+    </section>
+  </main>
+</section>
+
+<!-- ============ PAGE 3: STUDENT RESULT ============ -->
+<section id="v-student" class="view" hidden>
+  <header class="topbar">
+    <img src="img/logo.png" alt="" width="40" height="39"><strong>Jain Institute of Technology, Davangere</strong>
+    <span class="pill">Student</span>
+    <button type="button" class="btn ghost small" id="s-out">Sign out</button>
+  </header>
+  <div class="hero"><div class="hero-in"><h2>Your result</h2><p>Only your own marks and grade are shown here.</p></div></div>
+
+  <main class="wrap pull">
+    <section class="card result" id="result"></section>
+  </main>
+</section>
+
+<script src="api-local.js"></script>
+<script src="app.js"></script>
+
+</body></html>
